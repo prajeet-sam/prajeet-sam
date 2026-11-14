@@ -1,252 +1,235 @@
-<!-- ===================== HEADER ===================== -->
+ <!-- ===================== HEADER ===================== -->
 
 <p align="center">
-  <img src="./avatar-draw.svg" width="180" alt="Jeet's avatar" />
+  <img src="./avatar-draw.svg" width="175" alt="Jeet's avatar" />
 </p>
 
 <h1 align="center">Hey, I'm Jeet 👋</h1>
 
 <p align="center">
-  <strong>ENTC Student • Developer • Builder • Explorer</strong>
+  <strong>Electronics Engineer in Progress · Developer · Product Builder</strong>
 </p>
 
 <p align="center">
-  Building at the intersection of <strong>search, design, code, and AI</strong>.
+  Building at the intersection of <strong>software, AI, engineering, and product design.</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prajeet-sam-025117419/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/prajeet-sam-79536a412/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/JeetLearnsSomething">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/prajeet-sam">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-<br>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=6C63FF&center=true&vCenter=true&width=700&lines=SEO+%26+GEO;UI%2FUX+%26+Web+Development;AI+%2F+ML+Exploration;Building+projects+throughout+college" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=8B7CFF&center=true&vCenter=true&width=750&lines=Exploring+Software+Engineering;Building+Useful+Digital+Products;Experimenting+with+AI+%26+Intelligent+Systems;Electronics+%2B+Code+%2B+Creativity;Always+Learning.+Always+Building." />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## `$ whoami`
 
-I'm **Jeet**, a first-year **B.Tech Electronics & Telecommunication Engineering (ENTC)** student at **Symbiosis Institute of Technology, Pune**.
+I'm **Jeet**, a first-year B.Tech Electronics & Telecommunication Engineering student at **Symbiosis Institute of Technology, Pune**.
 
-I'm interested in building useful digital products and understanding the systems behind them — from how interfaces are designed to how information gets discovered by search engines and AI systems.
+I enjoy turning ideas into working products, exploring unfamiliar technologies, and solving problems through engineering.
 
-### Currently focused on
+My interests span multiple domains — from full-stack development and AI to financial technology, search systems, and computational biology.
 
-* 🔍 **SEO & GEO** — search engines, AI answer engines & discoverability
-* 🎨 **UI/UX** — thoughtful interfaces and product experiences
-* 💻 **Web Development** — frontend, backend & deployment
-* 🤖 **AI / ML** — applied AI and data-driven products
-* 📈 **Finance AI & Quant** — an area I'm actively exploring
-* 🧬 **Bioinformatics** — another long-term area of interest
+I'm particularly interested in understanding how products work beyond their interfaces: the architecture, data, algorithms, engineering decisions, and systems that power them.
 
-> **My approach:** Learn something → build something → break it → fix it → ship it.
+```python
+class Jeet:
+    def __init__(self):
+        self.education = "B.Tech ENTC @ SIT Pune"
+        self.interests = [
+            "Software Engineering",
+            "AI / ML",
+            "Product Development",
+            "UI / UX",
+            "SEO / GEO",
+            "FinTech & Quant",
+            "Bioinformatics"
+        ]
+
+        self.current_focus = "Building real-world projects"
+        self.mindset = "Learn by building"
+
+    def philosophy(self):
+        return "Learn → Experiment → Build → Ship → Improve"
+```
 
 ---
 
-# 🚀 Projects
+## ⚡ What I'm Exploring
 
-Projects are where most of my learning happens.
+| Domain | Interests |
+|---|---|
+| Software Engineering | Full-stack development, APIs, system design |
+| AI / ML | Applied AI, intelligent applications, data |
+| Product Engineering | UI/UX, architecture, product thinking |
+| Search Technology | SEO, GEO, AI answer engines |
+| FinTech | Financial intelligence, quantitative computing |
+| Computational Science | Bioinformatics, computational biology |
+
+---
+
+## 🚀 Things I've Built
 
 ### 🌙 Lantern
+A private cycle-tracking experience designed around awareness rather than gamification.
 
-**A private cycle-tracking experience designed around understanding rather than gamification.**
+Exploring thoughtful personal tracking, pattern recognition, privacy, and a calmer user experience.
 
-Lantern explores a gentler approach to personal tracking — focusing on patterns and awareness without streaks, guilt, or unnecessary pressure.
+**Stack:** `TypeScript`
 
-**Built with**
-
-`TypeScript`
-
-**Live**
-
-[🌐 Open Lantern](https://lanternforher.netlify.app/)
-
----
+[Live Project ↗](https://lanternforher.netlify.app/)
 
 ### 🚶 EmotionalWalk
+A mood-aware walking experience exploring the relationship between emotions, interaction design, and real-world exploration.
 
-**An experiment in reflective, mood-aware interaction design.**
+**Stack:** `TypeScript`
 
-EmotionalWalk explores how a digital experience can respond to emotions and help users reflect on what they're feeling.
-
-**Built with**
-
-`TypeScript`
-
-**Live**
-
-[🌐 Open EmotionalWalk](https://decide-ur-walk.netlify.app/)
-
----
+[Live Project ↗](https://decide-ur-walk.netlify.app/)
 
 ### 📚 Coaching Management System
+A CLI-based relational management application for educational institutions.
 
-**A CLI-based coaching and batch management system.**
+- Teacher management
+- Student management
+- Batch management
+- Relational database operations
+- CRUD functionality
 
-A relational CRUD application for managing:
+**Stack:** `Python` `MySQL`
 
-* 👨‍🏫 Teachers
-* 📚 Batches
-* 👨‍🎓 Students
+### 🏆 Smart India Hackathon 2026
+Currently exploring collaborative problem-solving and prototype development through my SIH 2026 project.
 
-Includes database-backed relationships and management operations using MySQL.
-
-**Built with**
-
-`Python` `MySQL`
-
----
-
-### 🧪 More Projects in Progress
-
-I'm currently experimenting with projects across:
-
-`Civic-Tech` · `Forensics` · `Productivity` · `AI/ML` · `Search` · `Web Development`
-
-More projects will appear here as they're shipped.
+[View Repository ↗](https://github.com/prajeet-sam/SIH2K26-SIH26082-MYPrototype-)
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Arsenal
 
 ### Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=c,python,javascript,typescript" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=c,python,javascript,typescript" />
 </p>
 
-### Frontend & Web
-
+### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,html,css" alt="Web technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
 </p>
 
-### Backend & Database
-
+### Backend & Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,mysql" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,mysql" />
 </p>
 
-### Tools
-
+### Tools & Environment
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
 
-# 🧠 Areas I'm Exploring
+## 🧠 Current Learning Map
 
 ```text
-Web Development
-      │
-      ├── UI / UX
-      ├── React
-      ├── Backend
-      └── Production Projects
+01 / SOFTWARE ENGINEERING
+    ├── Data Structures & Algorithms
+    ├── Full-Stack Development
+    ├── Backend Engineering
+    └── System Design
 
-AI / ML
-      │
-      ├── Python
-      ├── Data
-      ├── Applied AI
-      └── Intelligent Products
+02 / ARTIFICIAL INTELLIGENCE
+    ├── Python & Data Processing
+    ├── Machine Learning
+    ├── Applied AI
+    └── Intelligent Systems
 
-Search
-      │
-      ├── SEO
-      ├── GEO
-      └── AI Answer Engines
+03 / SEARCH & DISCOVERABILITY
+    ├── Search Engine Optimization
+    ├── Generative Engine Optimization
+    └── AI Search Systems
 
-Future Exploration
-      │
-      ├── Finance AI
-      ├── Quantitative Applications
-      └── Bioinformatics
+04 / INTERDISCIPLINARY COMPUTING
+    ├── Financial Technology
+    ├── Quantitative Computing
+    ├── Bioinformatics
+    └── Computational Biology
 ```
 
 ---
 
-# 📊 GitHub
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=JeetLearnsSomething&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-    alt="Jeet's GitHub statistics"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeetLearnsSomething&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Jeet's most used languages"
-  />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=prajeet-sam&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajeet-sam&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=JeetLearnsSomething&theme=tokyonight&hide_border=true"
-    alt="Jeet's GitHub streak"
-  />
+  <img width="70%" src="https://streak-stats.demolab.com?user=prajeet-sam&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=prajeet-sam&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
 
-# 🎯 What I'm Working Toward
+## 🎯 The Road Ahead
 
 ```text
-First Year
-   ↓
-Strong Programming + Web Fundamentals
-   ↓
-Real Projects + Open Source
-   ↓
-Internships + Hackathons
-   ↓
-AI / ML + Applied Systems
-   ↓
-Specialization
-   ↓
-Build Things That People Actually Use
+         STRONG FOUNDATIONS
+                 │
+                 ▼
+       PROGRAMMING & ENGINEERING
+                 │
+                 ▼
+       PROJECTS & EXPERIMENTATION
+                 │
+                 ▼
+       OPEN SOURCE & HACKATHONS
+                 │
+                 ▼
+        REAL-WORLD EXPERIENCE
+                 │
+                 ▼
+       ADVANCED ENGINEERING
+                 │
+                 ▼
+        BUILD SOMETHING
+          THAT MATTERS.
 ```
 
 ---
 
-# 📌 Currently Learning
+## 💭 Beyond the Code
+
+I don't want my GitHub to be a collection of copied tutorials or projects built just to fill a portfolio.
+
+I want it to represent the process of becoming an engineer:
+
+- Exploring ideas outside my comfort zone.
+- Learning how complex systems work.
+- Building things that solve actual problems.
+- Making mistakes and understanding why.
+- Turning experiments into useful products.
+
+I'm still early in the journey, and that's what makes it exciting.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/SEO-4285F4?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/GEO-6C63FF?style=flat-square" />
-</p>
-
----
-
-## 💭 A Little More
-
-I don't want GitHub to be a collection of tutorials I've followed.
-
-I want it to show a progression:
-
-**learning → experimenting → building → shipping → improving.**
-
-Most of the interesting stuff is still ahead.
-
----
-
-<p align="center">
-  <strong>Build → Learn → Break → Fix → Ship → Repeat.</strong>
+  <strong>BUILD. EXPLORE. EXPERIMENT. REPEAT.</strong>
 </p>
 
 <p align="center">
-  <sub>Thanks for stopping by 👋</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8B7CFF&height=100&section=footer" />
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting my corner of GitHub. 👋</sub>
 </p>
